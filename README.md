@@ -20,7 +20,7 @@
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
-# 📊 GitHub Stats:
+# 📊 GitHub Statistics:
 ![](https://github-readme-stats.shion.dev/api?username=akhand911&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=akhand911&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
